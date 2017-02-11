@@ -1,0 +1,37 @@
+It governs the privacy terms of our aplication StudieCoach, located at https://play.google.com/store/apps/details?id=se.chalmers.datx02_15_36.studeraeffektivt.
+ 
+******Your Privacy******
+
+StudieCoach follows all legal requirements to protect your privacy. Our Privacy Policy is a legal statement that explains how we may collect information from you, how we may share your information, and how you can limit our sharing of your information. You will see terms in our Privacy Policy that are capitalized. These terms have meanings as described in the Definitions section below.
+ 
+******Automatic Information******
+
+We automatically receive information from your mobile device. This information includes the version of Android your device is operating on. We use all of this information to analyze trends among our Users to help improve our application. Other than that, the application uses Google Account Services in order to recieve information about the your calendar to help you improve your studies.
+ 
+******Third Party Services ******
+
+StudieCoach does not intend to transfer Personal Information without your consent to third parties who are not bound to act on StudieCoach behalf unless such transfer is legally required. Similarly, it is against StudieCoach policy to sell Personal Information collected online without consent. 
+ 
+******Your Consent******
+
+By using our application, you consent to the terms of our processing of Personal Information for the purposes given above as well as those explained where StudieCoach collects Personal Information about the devices. 
+ 
+******Information security******
+
+We take appropriate security measures to protect against unauthorized access to or unauthorized alteration, disclosure or destruction of data.
+ 
+We restrict access to your personally identifying information to employees who need to know that information in order to operate, develop or improve our services.
+
+Updating your information We provide mechanisms for updating and correcting your personally identifying information for many of our services. 
+
+******Information Sharing and Disclosure******
+
+StudieCoach does not rent, sell, or share personal information about you with other people (save with your consent) or non-affiliated companies.
+ 
+******Privacy Policy Updates******
+
+We reserve the right to modify this Privacy Policy at any time. You should review this Privacy Policy frequently. If we make material changes to this policy, we may notify you on by email, or by any method we determine. The method we chose is at our sole discretion. We will also change the “Last Updated” date at the beginning of this Privacy Policy. Any changes we make to our Privacy Policy are effective as of this Last Updated date and replace any prior Privacy Policies.
+ 
+******Questions About Our Privacy Practices or This Privacy Policy******
+
+If you have any questions about our Privacy Practices or this Policy, please contact us.
